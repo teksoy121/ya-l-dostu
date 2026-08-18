@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Nabız ve Tansiyon Takip</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; padding: 50px;">
+    <h1>Nabız ve Tansiyon Takip Uygulaması</h1>
+    <p>Sağlık verilerinizi kolayca takip edin ve raporlayın.</p>
+    <hr style="width: 50%; margin: 30px auto;">
+    <h2>Premium Üyelik Paketleri</h2>
+    <p><b>Aylık Erişim Paketi:</b> 100 TL</p>
+    <br>
+    <p>İletişim & Destek: destek@nabiztakip.com</p>
+</body>
+</html>
